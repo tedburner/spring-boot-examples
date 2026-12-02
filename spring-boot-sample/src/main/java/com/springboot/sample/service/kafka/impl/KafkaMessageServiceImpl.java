@@ -4,7 +4,7 @@ import com.springboot.sample.persist.kafkaMessage.KafkaMessageMapper;
 import com.springboot.sample.service.kafka.KafkaMessageService;
 import org.springframework.stereotype.Service;
 
-import javax.annotation.Resource;
+import jakarta.annotation.Resource;
 
 /**
  * @author: 蒋灵俊

@@ -21,7 +21,7 @@ import org.aspectj.lang.annotation.Pointcut;
 import org.springframework.aop.support.AopUtils;
 import org.springframework.stereotype.Component;
 
-import javax.annotation.Resource;
+import jakarta.annotation.Resource;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.List;
