@@ -5,8 +5,8 @@ import com.kit.common.test.UserDTO;
 import com.kit.common.util.common.gson.FormatUtils;
 import org.apache.commons.lang3.StringUtils;
 
-import javax.websocket.DecodeException;
-import javax.websocket.EndpointConfig;
+import jakarta.websocket.DecodeException;
+import jakarta.websocket.EndpointConfig;
 import java.lang.reflect.Type;
 
 /**
@@ -15,7 +15,7 @@ import java.lang.reflect.Type;
  * @version：1.0.0
  * @description: 解码器
  */
-public class MessageDecoder implements javax.websocket.Decoder.Text<Person> {
+public class MessageDecoder implements jakarta.websocket.Decoder.Text<Person> {
 
 
     @Override

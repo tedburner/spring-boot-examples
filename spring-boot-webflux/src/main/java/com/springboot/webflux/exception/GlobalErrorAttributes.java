@@ -2,6 +2,7 @@ package com.springboot.webflux.exception;
 
 import org.springframework.boot.web.error.ErrorAttributeOptions;
 import org.springframework.boot.web.reactive.error.DefaultErrorAttributes;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Component;
 import org.springframework.web.reactive.function.server.ServerRequest;
 
@@ -23,8 +24,8 @@ public class GlobalErrorAttributes extends DefaultErrorAttributes {
             GlobalException ex = (GlobalException) getError(request);
             map.put("exception", ex.getClass().getSimpleName());
             map.put("message", ex.getMessage());
-            map.put("status", ex.getStatus().value());
-            map.put("error", ex.getStatus().getReasonPhrase());
+            map.put("status", ex.getStatusCode().value());
+            map.put("error", HttpStatus.valueOf(ex.getStatusCode().value()).getReasonPhrase());
             return map;
         }
 
