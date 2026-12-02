@@ -16,6 +16,8 @@
     <properties>
         <mybatis-plus.version>3.5.1</mybatis-plus.version>
         <java.version>17</java.version>
+        <gson.version>2.10.1</gson.version>
+        <jackson-bom.version>2.18.11</jackson-bom.version>
     </properties>
     <dependencies>
         <dependency>
