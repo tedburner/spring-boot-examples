@@ -7,7 +7,7 @@ import org.springframework.scheduling.config.ScheduledTaskRegistrar;
 import org.springframework.scheduling.support.CronTrigger;
 import org.springframework.stereotype.Component;
 
-import java.util.Date;
+import java.time.Instant;
 
 /**
  * @author: kiturone
@@ -31,7 +31,7 @@ public class DynamicCronJob implements SchedulingConfigurer {
         }, triggerContext -> {
             // 刷新cron时间
             CronTrigger cronTrigger = new CronTrigger(taskCron);
-            Date nextExecuteTime = cronTrigger.nextExecutionTime(triggerContext);
+            Instant nextExecuteTime = cronTrigger.nextExecution(triggerContext);
             return nextExecuteTime;
         });
     }

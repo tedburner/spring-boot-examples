@@ -18,20 +18,21 @@ spring:
       connection-test-query: SELECT 1
   jpa:
     database: MySQL
-    database-platform: org.hibernate.dialect.MySQL5InnoDBDialect
+    database-platform: org.hibernate.dialect.MySQLDialect
     #show-sql: true
     hibernate:
       ddl-auto: update
       naming:
         implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl
-        physical-strategy: org.springframework.boot.orm.jpa.hibernate.SpringPhysicalNamingStrategy
-  redis:
-    host: 127.0.0.1
-    port: 6379
-    password: 123456
-    jedis:
-      pool:
-        max-active: 8
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      password: 123456
+      jedis:
+        pool:
+          max-active: 8
 demo:
   monitor:
     server-url: https://www.demo-monitor.com
